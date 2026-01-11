@@ -5,10 +5,110 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Grid & Flex Practice</title>
 </head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #f4f4f4;
+        padding: 20px;
+    }
+    .container{
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 20px;
+    }
+    .food{
+        background-color: #fff;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        padding: 15px;
+        text-align: center;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .food img{
+        max-width: 100%;
+        height: auto;
+        border-radius: 5px;
+    }
+    .food h3{
+        margin: 10px 0;
+        font-size: 1.2em;
+    }
+    .food p{
+        margin: 10px 0;
+        color: #555;
+    }
+    .food button{
+        background-color: #28a745;
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 1em;
+    }
+    .food button:hover{
+        background-color: #218838;
+    }
+
+    .food:nth-child(odd){
+        background-color: #e9f7ef;
+    }
+
+    @media screen and (max-width:576px){
+        .container{
+            grid-template-columns: repeat(1, 1fr);
+        }
+    }
+</style>
 <body>
-    <header>
-        <h1>Welcome to Grid & Flex Practice</h1>
-    </header>
+    <!-- .container>.food*12>img[src="images/pizza.png"]+h3{food - $}+p{price: \$$00}+p>lorem20^btn{Buy Now} -->
+    
+    <div class="container">
+        <div class="food">
+            <img src="./images/tshirt.jpg" alt="tshirt image">
+            <h3>food - $1</h3>
+            <p>price: $00</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque sit amet accumsan arcu.</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="food">
+            <img src="./images/tshirt.jpg" alt="tshirt image">
+            <h3>food - $2</h3>
+            <p>price: $00</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque sit amet accumsan arcu.</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="food">
+            <img src="./images/tshirt.jpg" alt="tshirt image">
+            <h3>food - $3</h3>
+            <p>price: $00</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque sit amet accumsan arcu.</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="food">
+            <img src="./images/tshirt.jpg" alt="tshirt image">
+            <h3>food - $4</h3>
+            <p>price: $00</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque sit amet accumsan arcu.</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="food">
+            <img src="./images/tshirt.jpg" alt="tshirt image">
+            <h3>food - $5</h3>
+            <p>price: $00</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque sit amet accumsan arcu.</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="food">
+            <img src="./images/tshirt.jpg" alt="tshirt image">
+            <h3>food - $6</h3>
+            <p>price: $00</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque sit amet accumsan
     
 </body>
 </html>
